@@ -1,0 +1,41 @@
+[06:18:46] [Server thread/INFO]: Starting minecraft server version 1.12.2
+[06:18:46] [Server thread/INFO]: Loading properties
+[06:18:46] [Server console handler/ERROR]: Exception handling console input
+java.io.IOException: Неверный дескриптор
+	at java.io.FileInputStream.readBytes(Native Method) ~[?:?]
+	at java.io.FileInputStream.read(FileInputStream.java:328) ~[?:?]
+	at java.lang.System$In.read(System.java:2252) ~[?:?]
+	at java.io.BufferedInputStream.read1(BufferedInputStream.java:345) ~[?:?]
+	at java.io.BufferedInputStream.implRead(BufferedInputStream.java:420) ~[?:?]
+	at java.io.BufferedInputStream.read(BufferedInputStream.java:399) ~[?:?]
+	at sun.nio.cs.StreamDecoder.readBytes(StreamDecoder.java:350) ~[?:?]
+	at sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:393) ~[?:?]
+	at sun.nio.cs.StreamDecoder.lockedRead(StreamDecoder.java:217) ~[?:?]
+	at sun.nio.cs.StreamDecoder.read(StreamDecoder.java:171) ~[?:?]
+	at java.io.InputStreamReader.read(InputStreamReader.java:190) ~[?:?]
+	at java.io.BufferedReader.fill(BufferedReader.java:160) ~[?:?]
+	at java.io.BufferedReader.implReadLine(BufferedReader.java:370) ~[?:?]
+	at java.io.BufferedReader.readLine(BufferedReader.java:347) ~[?:?]
+	at java.io.BufferedReader.readLine(BufferedReader.java:436) ~[?:?]
+	at nz$2.run(SourceFile:100) [server.jar:?]
+[06:18:46] [Server thread/INFO]: Default game type: SURVIVAL
+[06:18:46] [Server thread/INFO]: Generating keypair
+[06:18:46] [Server thread/INFO]: Starting Minecraft server on *:25565
+[06:18:46] [Server thread/INFO]: Using default channel type
+[06:18:46] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[06:18:46] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[06:18:46] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[06:18:46] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[06:18:46] [Server thread/INFO]: Preparing level "world"
+[06:18:46] [Server thread/INFO]: Loaded 488 advancements
+[06:18:46] [Server thread/INFO]: Preparing start region for level 0
+[06:18:47] [Server thread/INFO]: Done (0.892s)! For help, type "help" or "?"
+[06:18:56] [Server thread/INFO]: ejastico[/10.8.1.3:56351] logged in with entity id 11 at (1163.933630286648, 58.0, 35.080417593874365)
+[06:18:56] [Server thread/INFO]: ejastico joined the game
+[06:50:12] [Server thread/INFO]: Stopping server
+[06:50:12] [Server thread/INFO]: Saving players
+[06:50:12] [Server thread/INFO]: Saving worlds
+[06:50:12] [Server thread/INFO]: Saving chunks for level 'world'/overworld
+[06:50:12] [Server thread/INFO]: Saving chunks for level 'world'/the_nether
+[06:50:12] [Server thread/INFO]: Saving chunks for level 'world'/the_end
+[06:50:12] [Server Shutdown Thread/INFO]: Stopping server
